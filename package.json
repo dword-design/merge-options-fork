@@ -1,6 +1,6 @@
 {
-  "name": "merge-options",
-  "version": "3.0.4",
+  "name": "@dword-design/merge-options-fork",
+  "version": "0.0.1",
   "description": "Merge Option Objects",
   "license": "MIT",
   "repository": "schnittstabil/merge-options",
